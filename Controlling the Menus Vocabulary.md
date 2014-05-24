@@ -4,8 +4,8 @@ This page documents the development of a controlled vocabulary to organize data 
 
 #### Top-level Facets
 - **[Foods](#foods)**
-- **Non-Food Products**
-- **Agents**
+- **[Non-Food Products](#nonfoods)**
+- **[Agents](#agents)**
 - **Places**
 - **Activities**
 - **Brand Names** (following AAT)
@@ -41,10 +41,10 @@ This page documents the development of a controlled vocabulary to organize data 
     - Coffee
     - Tea
 
-**Non-Food Products Facet**
+**Non-Food Products Facet** <a name="nonfoods"></a>
 - Tobacco Products
 
-**Agents Facet**
+**Agents Facet** <a name="agents"></a>
 - Persons
 - Families
 - Corporate Bodies
