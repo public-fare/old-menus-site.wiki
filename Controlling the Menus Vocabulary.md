@@ -30,9 +30,15 @@ This page documents the development of a controlled vocabulary to organize data 
         - Soft Drinks
         - Coffee
         - Tea
-- Activities
 - Non-Food Products
     - Tobacco Products
+- Agents
+    - Persons
+    - Families
+    - Corporate Bodies
+- Places
+- Activities
+- Brand Names (following AAT)
 - TBD?
 
 #### References
