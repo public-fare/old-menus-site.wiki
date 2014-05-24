@@ -9,6 +9,7 @@ This page documents the development of a controlled vocabulary to organize data 
 - **Places**
 - **Activities**
 - **Brand Names** (following AAT)
+- **[Menus](#menus)**
 - TBD?
 
 <hr/>
@@ -48,6 +49,13 @@ This page documents the development of a controlled vocabulary to organize data 
 - Persons
 - Families
 - Corporate Bodies
+
+**Menus Facet** <a name="menus"></a>
+- Hotel
+- Restaurant
+- Transit
+- Organization (need better label?)
+- Individual (need better label?)
 
 #### References
 - [AGROVOC](http://aims.fao.org/standards/agrovoc)
