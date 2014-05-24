@@ -3,12 +3,12 @@ This page documents the development of a controlled vocabulary to organize data 
 *This document is a DRAFT* 
 
 #### Top-level Facets
-- Foods
-- Non-Food Products
-- Agents
-- Places
-- Activities
-- Brand Names (following AAT)
+- **Foods**
+- **Non-Food Products**
+- **Agents**
+- **Places**
+- **Activities**
+- **Brand Names** (following AAT)
 - TBD?
 
 **Foods Facet**
