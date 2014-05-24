@@ -3,7 +3,7 @@ This page documents the development of a controlled vocabulary to organize data 
 *This document is a DRAFT* 
 
 #### Top-level Facets
-- **Foods**
+- **[Foods](#foods)**
 - **Non-Food Products**
 - **Agents**
 - **Places**
@@ -11,7 +11,9 @@ This page documents the development of a controlled vocabulary to organize data 
 - **Brand Names** (following AAT)
 - TBD?
 
-**Foods Facet**
+<hr/>
+
+**Foods Facet** <a name="foods"></a>
 - Animal Foods
     - Meat
     - Poultry
