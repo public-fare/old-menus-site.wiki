@@ -24,11 +24,13 @@ This page documents the development of a controlled vocabulary to organize data 
     - Offal
 - Plant Foods
     - Vegetables
+    - Fruits
     - Grains
 - Prepared Foods
     - Appetizers
     - Soups
     - Salads
+    - Sandwiches
     - Sauces and Dressings
     - Breads
     - Confectionery
