@@ -68,6 +68,8 @@ Original data value --> minor normalization/correction --> application of 1 or m
 - Organization (need better label?)
 - Individual (need better label?)
 
+***
+
 #### Use Cases
 
 * "Pickled lambs' tongues"
