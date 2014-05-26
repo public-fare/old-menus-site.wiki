@@ -6,7 +6,7 @@ This page documents the development of a controlled vocabulary to organize data 
 
 Original data value --> minor normalization/correction --> application of 1 or more terms from controlled vocabulary
 
-#### Top-level Facets
+#### Top-level Facets (skos:Concept)
 - **[Foods](#foods)**
 - **[Non-Food Products](#nonfoods)**
 - **[Agents](#agents)**
