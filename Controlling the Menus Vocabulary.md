@@ -12,7 +12,7 @@ Original data value --> minor normalization/correction --> application of 1 or m
 - **[Agents](#agents)**
 - **Places**
 - **Activities**
-- **Brand Names** (following AAT)
+- **[Brand Names](#brands)** (following AAT)
 - **[Menus](#menus)**
 - TBD?
 
@@ -57,6 +57,9 @@ Original data value --> minor normalization/correction --> application of 1 or m
 - Persons
 - Families
 - Corporate Bodies
+
+**Brand Names Facet** <a name="brands"></a>
+- *ex: Veuve Clicquot*
 
 **Menus Facet** <a name="menus"></a>
 - Hotel
