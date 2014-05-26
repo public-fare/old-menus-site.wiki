@@ -50,6 +50,8 @@ Original data value --> minor normalization/correction --> application of 1 or m
 
 **Non-Food Products Facet** <a name="nonfoods"></a>
 - Tobacco Products
+    - *ex: cigarette*
+    - *ex: cigar*
 
 **Agents Facet** <a name="agents"></a>
 - Persons
