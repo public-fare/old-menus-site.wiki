@@ -46,7 +46,6 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Sauces and Dressings
     - Breads
     - Confectionery
-    - Processed ingredient
 - Beverages
     - Alcoholic Beverages
         - Beer
