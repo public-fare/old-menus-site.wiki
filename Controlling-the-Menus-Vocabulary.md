@@ -33,6 +33,11 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Flesh
     - Offal
     - Bones
+    - Leaves
+    - Roots
+    - Seeds
+    - Shoots
+    - Flowers
 - Prepared Foods
     - Appetizers
     - Soups
