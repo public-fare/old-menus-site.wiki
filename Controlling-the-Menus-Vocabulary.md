@@ -19,17 +19,18 @@ Original data value --> minor normalization/correction --> application of 1 or m
 <hr/>
 
 **Foods Facet** <a name="foods"></a>
-- Animal Foods
+- Animals
     - Meat
     - Poultry
     - Seafood
-    - Dairy
-    - Eggs
-    - Offal
-- Plant Foods
+- Plants
     - Vegetables
     - Fruits
     - Grains
+- Parts
+    - Dairy
+    - Eggs
+    - Flesh
 - Prepared Foods
     - Appetizers
     - Soups
