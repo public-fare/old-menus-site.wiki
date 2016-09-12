@@ -42,6 +42,7 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Appetizers
     - Soups
     - Salads
+    - Pastas
     - Sandwiches
     - Sauces and Dressings
     - Breads
