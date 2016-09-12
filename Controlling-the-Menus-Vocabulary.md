@@ -46,7 +46,8 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Sandwiches
     - Sauces and Dressings
     - Pickles, Relishes, and Preserves
-    - Stuffing and Forcemeat
+    - Stuffing
+    - Charcuterie
     - Breads
     - Dessert
         - Confectionery
