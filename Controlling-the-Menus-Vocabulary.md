@@ -47,8 +47,11 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Sauces and Dressings
     - Pickles, Relishes, and Preserves
     - Stuffing and Forcemeat
-    - Breads and Pastries
-    - Confectionery
+    - Breads
+    - Dessert
+        - Confectionery
+        - Puddings and Trifles
+        - Pastries
 - Beverages
     - Alcoholic Beverages
         - Beer
