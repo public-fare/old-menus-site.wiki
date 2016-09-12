@@ -45,7 +45,7 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Pastas
     - Sandwiches
     - Sauces and Dressings
-    - Breads
+    - Breads and Pastries
     - Confectionery
 - Beverages
     - Alcoholic Beverages
