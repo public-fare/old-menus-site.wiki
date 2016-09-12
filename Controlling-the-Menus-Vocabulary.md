@@ -45,6 +45,8 @@ Original data value --> minor normalization/correction --> application of 1 or m
     - Pastas
     - Sandwiches
     - Sauces and Dressings
+    - Pickles, Relishes, and Preserves
+    - Stuffing and Forcemeat
     - Breads and Pastries
     - Confectionery
 - Beverages
