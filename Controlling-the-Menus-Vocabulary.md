@@ -19,6 +19,7 @@ Original data value --> minor normalization/correction --> application of 1 or m
 <hr/>
 
 **Foods Facet** <a name="foods"></a>
+\[NB: This version superseded by https://github.com/public-fare/food-schema/blob/master/food.json \]
 - Animals
     - Meat
     - Poultry
